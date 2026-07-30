@@ -10,7 +10,7 @@
 
 - 👀 I’m interested in **Cyber Security**
 - 🌱 I’m currently learning **Linux**
-- 💬 Ask me about **C, C++, Python, Java**
+- 💬 Ask me about **C++, Python, Java**
 - 📫 How to reach me: **mohmdjishan607@gmail.com**
 - 😄 Pronouns: **He/Him**
 - ⚡ Fun fact: *"As I lay down my knowledge, I feel as though I am a fool."*
